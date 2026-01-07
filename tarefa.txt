@@ -1,0 +1,7 @@
+Crie uma pasta no computador para organizar todos os arquivos da atividade;-ok
+Faça o download do arquivo HTML disponibilizado em anexo e salve-o dentro dessa pasta;-ok
+Abra o arquivo HTML no VSCode e analise a estrutura já existente, identificando os elementos que serão manipulados pelo JavaScript;-ok
+No arquivo HTML fornecido, escreva o conteúdo das funções no local indicado pelos comentários;-ok
+Dentro das funções de soma, subtração, multiplicação e divisão, utilize comandos como querySelector para acessar os inputs e demais elementos necessários para a operação;-ok
+Salve o arquivo e abra o HTML no navegador para testar se a interação entre HTML e JavaScript está funcionando conforme o esperado.-ok
+Em caso de dúvidas ou dificuldades, assista ao trecho final da aula gravada, onde há um exemplo bem explicado mostrando como ajustar corretamente as funções.

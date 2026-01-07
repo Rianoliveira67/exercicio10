@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+	<meta charset="UTF-8" />
+	<title>Mini Calculadora</title>
+
+	<style>
+		input {
+			padding: 5px;
+			margin: 5px;
+		}
+
+		button {
+			padding: 8px 15px;
+			margin: 5px;
+			border: 1px solid #888;
+			background-color: #f2f2f2;
+			border-radius: 4px;
+			cursor: pointer;
+		}
+
+		button:hover {
+			background-color: #e0e0e0;
+		}
+
+		#resultado {
+			margin-top: 15px;
+			font-weight: bold;
+		}
+	</style>
+</head>
+
+<body>
+	<h2>Mini Calculadora</h2>
+
+	<input type="number" id="n1" placeholder="Número 1" />
+	<br />
+	<input type="number" id="n2" placeholder="Número 2" />
+	<br />
+
+	<button onclick="somar()">+</button>
+	<button onclick="subtrair()">-</button>
+	<button onclick="multiplicar()">*</button>
+	<button onclick="dividir()">/</button>
+
+	<div id="resultado"></div>
+
+	<script>
+		function somar() {
+			let n1 = Number(document.querySelector("#n1").value);
+			let n2 = Number(document.querySelector("#n2").value);
+
+			let resultado = n1 + n2;
+
+			document.querySelector("#resultado").innerHTML =
+				"Resultado: " + resultado;
+		}
+
+		function subtrair() {
+			let n1 = Number(document.querySelector("#n1").value);
+			let n2 = Number(document.querySelector("#n2").value);
+
+			let resultado = n1 - n2;
+
+			document.querySelector("#resultado").innerHTML =
+				"Resultado: " + resultado;
+		}
+
+		function multiplicar() {
+			let n1 = Number(document.querySelector("#n1").value);
+			let n2 = Number(document.querySelector("#n2").value);
+
+			let resultado = n1 * n2;
+
+			document.querySelector("#resultado").innerHTML =
+				"Resultado: " + resultado;
+		}
+
+		function dividir() {
+			let n1 = Number(document.querySelector("#n1").value);
+			let n2 = Number(document.querySelector("#n2").value);
+
+			let resultado = n1 / n2;
+
+			document.querySelector("#resultado").innerHTML =
+				"Resultado: " + resultado;
+		}
+	</script>
+</body>
+</html>
